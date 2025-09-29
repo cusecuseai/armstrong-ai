@@ -1,5 +1,4 @@
 from fastapi import FastAPI
-import os
 
 app = FastAPI(title="Armstrong AI API", version="0.1.0")
 
